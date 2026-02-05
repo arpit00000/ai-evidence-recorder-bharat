@@ -1,2 +1,14 @@
-# ai-evidence-recorder-bharat
-AI Evidence Recorder for Bharat is an AI-powered mobile platform that captures incidents with GPS and timestamps, secures them against tampering, and generates legal-ready evidence reports. With offline and multilingual support, it empowers citizens across India to safely document events and strengthen access to justice.
+# AI Evidence Recorder for Bharat
+
+Turning smartphones into trusted legal witnesses using AI.
+
+## Why It Matters
+Evidence is often lost. Truth should not depend on luck.
+
+## What Makes Us Different?
+- Tamper-proof recordings
+- AI-generated legal reports
+- Offline-first for rural India
+
+## Vision
+Make every citizen legally empowered.
